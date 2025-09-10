@@ -1,0 +1,39 @@
+|----------------|
+|  love2d-mines  |
+|----------------|
+
+Mostafa's Minesweeper clone, written in Lua with Love2D.
+
+
+
+[ How to run ]
+
+You need to have Love2D installed
+either from the site for Windows, macOS, Ubuntu, Android, or anything else: https://love2d.org/
+or the package repos if you're on Linux, using the respective distro's package manager.
+
+Then run `love game/` from the base directory of the repo, or drag the folder to the exe file if you happen to be on Windows.
+
+
+
+[ Gameplay ]
+
+https://en.wikipedia.org/wiki/Minesweeper_(video_game)
+
+
+
+[ Controls ]
+
+Left click to reveal a tile, right click to flag a tile.
+
+If you lose, click the face at the top to restart. (same goes if you win)
+
+
+
+Use W/A/S/D to change the size of the grid, and I/O to change the number of mines.
+
+
+
+[ License ]
+
+This project is licensed under the MIT License.
